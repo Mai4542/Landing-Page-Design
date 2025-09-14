@@ -1,0 +1,60 @@
+
+body
+{
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f8fb;
+    text-align: center;
+}
+header{
+    text-align: center;
+    background-image: url('https://i.imgur.com/RurqKDM.jpg');
+    color: #f4f8fb;
+    height: 200px;
+    padding-top: 30px ;
+    background-position: center;
+    line-height: 35px;
+}
+.feature{
+    column-count: 2;
+    padding: 20px;
+}
+div{
+     margin: 10px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 250px;
+    cursor: pointer;
+}
+div:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+footer
+{
+    border: 5px solid rgba(170, 166, 166, 0.464);
+    margin-top: 20px;
+    height: 98px;
+    text-align: center;
+    line-height: 60px;
+    background-color: rgba(0, 0, 0, 0.464);
+    color: white;
+}
+.yo
+{
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.yo:hover
+{
+    background-color: #0056b3;
+}
